@@ -37,6 +37,7 @@ def player_name(player: Player) -> str:
 # ──────────────────────────────────────────────────────────────────────
 
 class InventoryManagerPlugin(Plugin):
+    version = "1.0.20"
     depend = ["inventoryui"]
     api_version = "0.11"
 
@@ -57,7 +58,7 @@ class InventoryManagerPlugin(Plugin):
 
     def on_enable(self) -> None:
         """Called when plugin is enabled"""
-        self.logger.info("Inventory Manager Plugin v1.0.18 enabled!")
+        self.logger.info(f"Inventory Manager Plugin v{self.version} enabled!")
 
         # Initialize database
         try:
